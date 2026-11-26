@@ -271,3 +271,20 @@ body,
 .doc-authors__date {
   margin-left: 2px;
 }
+
+/* ---------- 首页：想看什么内容 → 提 issue ---------- */
+/* 底色用强调色的半透明层，亮/暗色自动各取各的；描边与 News 表格同一圈 */
+.issue-cta {
+  background: var(--md-accent-fg-color--transparent);
+  border-radius: 12px;
+  box-shadow: 0 0 0 1px var(--md-default-fg-color--lightest);
+  margin: 1.4em 0 0;
+  padding: 0.7em 1.1em;
+}
+/* 段落间距收紧，末段不留底边距 */
+.issue-cta p {
+  margin: 0 0 0.35em;
+}
+.issue-cta p:last-child {
+  margin-bottom: 0;
+}

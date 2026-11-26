@@ -139,6 +139,7 @@ frontmatter 加 `status` 字段（取值 `draft` / `accepted` / `superseded`）�
 - 读者点 ✕ 后，本次浏览器会话内不再出现（sessionStorage，非 cookie）；下次打开浏览器重新提醒一次
 - 公告失效（如故障恢复）后清空 block 内容，横幅整条消失；若值得留档，在 News 表补一行
 - 短暂、只与单篇内容相关的说明放该文档内，不占横幅
+- **长期有效的入口不放横幅**：横幅每次打开浏览器都会重新弹出，只留给会过期的通知。例如「想看什么内容 → 去 GitHub 提 issue」这个入口放在首页（`docs/index.md` 首屏，样式是 `stylesheets/extra.css` 的 `.issue-cta`）
 
 ## 7. 提交方式
 
